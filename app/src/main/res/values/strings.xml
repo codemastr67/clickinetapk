@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Clickinet</string>
+    <string name="accessibility_service_description">Lets Clickinet replay recorded taps and drags so it can play macros back, and forwards a captured tap through to the app underneath while recording.</string>
+</resources>

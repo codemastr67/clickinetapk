@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Clickinet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#2D6CDF</item>
+        <item name="colorPrimaryDark">#1B4EA8</item>
+        <item name="colorAccent">#2D6CDF</item>
+    </style>
+</resources>
