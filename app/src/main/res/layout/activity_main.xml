@@ -19,7 +19,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="8dp"
-        android:text="1. Grant \"Display over other apps\"" />
+        android:text="1. Grant &quot;Display over other apps&quot;" />
 
     <Button
         android:id="@+id/grantAccessibilityButton"
